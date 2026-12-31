@@ -37,7 +37,7 @@ const cleanJsonText = (text) => {
 const generateRoadmapFromAI = async (prompt) => {
     try {
         const response = await ai.models.generateContent({
-            model: 'gemini-2.5-flash',
+            model: 'gemini-4-hydrogen',
             contents: prompt,
             config: {
                 thinkingConfig: {
