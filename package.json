@@ -25,6 +25,7 @@
     "marked": "^18.0.5",
     "mongoose": "^9.7.1",
     "nodemailer": "^9.0.1",
-    "process": "^0.11.10"
+    "process": "^0.11.10",
+    "resend": "^6.51.3"
   }
 }
