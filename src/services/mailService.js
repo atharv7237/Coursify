@@ -11,7 +11,7 @@ const sendEmail = async (to, subject, text) => {
     try {
         const transporter = nodemailer.createTransport({
             host: 'smtp.gmail.com',
-            port: 587,
+            port: 443,
             secure: false,
             family: 4,
             auth: {
